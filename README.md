@@ -29,6 +29,7 @@ This plugin is for entertainment purposes only.
 
 ## Credits
 
+- [YouCanDoIt](https://github.com/Joy-less/YouCanDoIt) by [Joyless](https://github.com/Joy-less)
 - Inspired by [Anime Girl Messages](https://github.com/raphtalia/AnimeGirlMessages) by [SnakeWorl](https://www.roblox.com/users/633527)
 - [Anime Girls Holding Programming Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) by [cat-milk](https://github.com/cat-milk)
 - [Speech Bubble](https://pixabay.com/vectors/speech-bubble-speech-balloon-chat-145975) by [OpenClipart-Vectors](https://pixabay.com/users/openclipart-vectors-30363)
@@ -36,3 +37,7 @@ This plugin is for entertainment purposes only.
 - [Nya](https://freesound.org/s/336012) by [Mike_bes](https://freesound.org/people/Mike_bes)
 - [Hello](https://freesound.org/s/550890) & [Hi](https://freesound.org/s/550889) & [Hii](https://freesound.org/s/550891) by [miiumiiu](https://freesound.org/people/miiumiiu)
 - Icon made with [Dezgo](https://dezgo.com/txt2img)
+
+## Fork Notes
+
+Hi, as always if Joyless wants this taken down she has every right but assuming she doesn't care I'm planning on continuing support for this addon for as long as I'm alive and is feasible for me. I will also try to upload this as a separate addon in the Godot library once I make some programmer art for the icon and come up with a better name :3 I hope the 3'ish people that'll use this are happy that they'll continue being able to use this addon ^w^ 
