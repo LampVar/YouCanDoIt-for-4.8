@@ -35,13 +35,14 @@ func _enter_tree()->void:
 	reset_timer()
 	overlay_dock.hide()
 	# Add docks
-	EditorInterface.get_editor_main_screen().add_child(overlay_dock)
+	EditorInterface.get_dock_by_name("2D").add_child(overlay_dock)
 	add_control_to_bottom_panel(catalog_dock, "Girl Catalog")
 	# Add export stripper
 	add_export_plugin(export_stripper)
 	# Refresh initial catalog
 	refresh_catalog()
 	# Connect control events
+	main_screen_changed.connect(overlay_to_focused_dock)
 	filter_input.text_changed.connect(filter_catalog)
 	settings_button.pressed.connect(toggle_settings)
 	settings_interval_min_box.value_changed.connect(func(_value): settings_interval_changed())
@@ -326,6 +327,10 @@ func settings_interval_changed()->void:
 		settings_interval_min_box.value,
 		settings_interval_max_box.value
 	))
+#end
+
+func overlay_to_focused_dock(dock_title:String) -> void:
+	overlay_dock.reparent(EditorInterface.get_dock_by_name(dock_title))
 #end
 
 static func get_files_at(directory:String)->Array[String]:
