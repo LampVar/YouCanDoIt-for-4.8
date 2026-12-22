@@ -1,4 +1,4 @@
-<img src="https://github.com/Joy-less/YouCanDoIt/blob/main/Assets/Icon.png?raw=true" width=256 />
+<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/Icon.png?raw=true" width=256 />
 
 # You Can Do It!
 
@@ -9,9 +9,9 @@ Anime girls motivate you every 15-30 minutes in Godot 4.
 
 ## Screenshots
 
-<img src="https://github.com/Joy-less/YouCanDoIt/blob/main/Assets/YouCanDoIt%20Screenshot%201.png?raw=true" width=600 />
-<img src="https://github.com/Joy-less/YouCanDoIt/blob/main/Assets/YouCanDoIt%20Screenshot%202.png?raw=true" width=600 />
-<img src="https://github.com/Joy-less/YouCanDoIt/blob/main/Assets/YouCanDoIt%20Screenshot%203.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%201.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%202.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%203.png?raw=true" width=600 />
 
 ## Features
 
@@ -36,8 +36,7 @@ This plugin is for entertainment purposes only.
 - [Settings Cog](https://www.svgrepo.com/svg/134164/settings) by [SVG Repo](https://www.svgrepo.com)
 - [Nya](https://freesound.org/s/336012) by [Mike_bes](https://freesound.org/people/Mike_bes)
 - [Hello](https://freesound.org/s/550890) & [Hi](https://freesound.org/s/550889) & [Hii](https://freesound.org/s/550891) by [miiumiiu](https://freesound.org/people/miiumiiu)
-- Icon made with [Dezgo](https://dezgo.com/txt2img)
 
 ## Fork Notes
 
-Hi, as always if Joyless wants this taken down she has every right but assuming she doesn't care I'm planning on continuing support for this addon for as long as I'm alive and is feasible for me. I will also try to upload this as a separate addon in the Godot library once I make some programmer art for the icon and come up with a better name :3 I hope the 3'ish people that'll use this are happy that they'll continue being able to use this addon ^w^ 
+Hi, as always if Joyless wants this taken down she has every right but assuming she doesn't care I'm planning on continuing support for this addon for as long as I'm alive and is reasonable for me. I will also try to upload this as a separate addon in the Godot library once I make some programmer art for the icon and come up with a better name :3 I hope the 3'ish people that'll use this are happy that they'll continue being able to use this addon ^w^ 
